@@ -7,9 +7,26 @@ import asyncio
 from aiohttp import web
 from aiocoap import Context, Message, POST
 
+# MOTES = {
+#     "mote1": "coap://[fd00::212:4b00:d77:8403]",
+#     "mote2": "coap://[fd00::212:4b00:d6a:be83]",
+#     "mote3": "coap://[fd00::212:4b00:d53:d407]",
+#     "mote4": "coap://[fd00::212:4b00:d5d:eb84]",
+#     "mote5": "coap://[fd00::212:4b00:d53:1b01]",
+#     "mote6": "coap://[fd00::212:4b00:d6a:cb00]",
+#     "mote7": "coap://[fd00::212:4b00:d77:6584]",
+    
+# }
+
 MOTES = {
-    "mote1": "coap://[fd00::212:4b00:d77:8403]",
-    "mote2": "coap://[fd00::212:4b00:d6a:be83]",
+    "mote1": "coap://[fd00::202:2:2:2]",
+    "mote2": "coap://[fd00::203:3:3:3]",
+    "mote3": "coap://[fd00::204:4:4:4]",
+    "mote4": "coap://[fd00::205:5:5:5]",
+    "mote5": "coap://[fd00::206:6:6:6]",
+    "mote6": "coap://[fd00::207:7:7:7]",
+    "mote7": "coap://[fd00::208:8:8:8]",
+    
 }
 
 # handler leds
