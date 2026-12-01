@@ -27,4 +27,6 @@
 #define UIP_CONF_TCP 0
 #endif
 
+/* TX POWER — mesmo valor dos servidores */
+#define CC26XX_RF_CONF_TX_POWER -21
 #endif /* PROJECT_CONF_H_ */

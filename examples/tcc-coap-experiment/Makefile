@@ -1,0 +1,10 @@
+CONTIKI_PROJECT = coap-server
+all: $(CONTIKI_PROJECT)
+
+MODULES_REL += ./resources
+
+CONTIKI = ../leds-control
+
+include $(CONTIKI)/Makefile.dir-variables
+MODULES += $(CONTIKI_NG_APP_LAYER_DIR)/coap
+include $(CONTIKI)/Makefile.include
