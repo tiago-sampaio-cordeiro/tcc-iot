@@ -39,9 +39,32 @@ Engage with the community:
 
 ---
 
-## Projeto Adicional: Controle de LEDs via Proxy CoAP/HTTP
+## Firmwares usados no estudo do trabalho de conclusão de curso
 
-Este fork inclui funcionalidades adicionais desenvolvidas para controlar LEDs em motes CC2650:
+/examples/rpl-border-router/border-router.c
+/examples/tcc-coap-experiment/coap-server.c
+
+### Script em python para disparo de requisições
+
+/examples/experiment.py
+
+### Funcionalidades implementadas
+
+- border router otimizado para verificar a cada 30 segundos quais vizinhos estão conectados
+- coap servidor recebe a requisição, responde com RSSI e TTL.
+
+## Firmwares usados no projeto para controlar os leds do mote CC2650 a partir da interface web
+
+/examples/rpl-border-router/border-router.c
+/examples/coap/coap-example-server/coap-example-server.c
+
+### proxy python
+
+/proxy-web/proxy.py
+
+### interface web
+
+/proxy-web/index.html
 
 ### Funcionalidades implementadas
 
@@ -51,22 +74,6 @@ Este fork inclui funcionalidades adicionais desenvolvidas para controlar LEDs em
 - Proxy Python (proxy.py) para expor interface HTTP
   - Endpoint POST `/api/led/control` para enviar comandos aos motes
 - Interface web (index.html) para controlar LEDs pelo navegador ou celular
-
-### Estrutura do projeto adicional
-
-leds-control/
-/proxy-web
-proxy.py
-index.html
-/examples
-/rpl-border-router
-/border-router.c
-/coap-example-server
-coap-example-server.c
-/resources
-res-custom-led.c
-
-### Como usar
 
 - **Requisitos**
 
